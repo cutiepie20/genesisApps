@@ -1,7 +1,6 @@
-const CACHE_NAME = 'genesis-pwa-v1';
 const ASSETS = [
   '/',
-  '/genesis-dashboard.html',
+  '/index.html',
   'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap',
   'https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js'
 ];
@@ -32,7 +31,7 @@ self.addEventListener('fetch', (e) => {
       return res || fetch(e.request).catch(() => {
         // Fallback to cached html if navigation request fails
         if (e.request.mode === 'navigate') {
-          return caches.match('/genesis-dashboard.html');
+          return caches.match('/index.html');
         }
       });
     })
