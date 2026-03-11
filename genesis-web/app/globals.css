@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 45% 96%; /* #F0F4FA */
+    --foreground: 220 20% 26%; /* #353F50 */
+    --card: 0 0% 100%; /* #FFFFFF */
+    --card-foreground: 220 20% 26%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 26%;
+    --primary: 221 73% 63%; /* #5B86E5 */
+    --primary-foreground: 210 40% 98%;
+    --secondary: 184 66% 52%; /* #36D1DC */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 20% 94%;
+    --muted-foreground: 220 18% 69%; /* #A0AABF */
+    --accent: 220 20% 94%;
+    --accent-foreground: 220 20% 26%;
+    --destructive: 0 65% 67%; /* #E57373 */
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 40% 92%; /* #E2E8F4 */
+    --input: 220 40% 92%;
+    --ring: 221 73% 63%;
+    --radius: 1rem;
+
+    /* Custom Colors */
+    --emotion-stabil: 122 41% 65%; /* #81C784 */
+    --emotion-cemas: 36 100% 65%; /* #FFB74D */
+    --emotion-lelah: 0 65% 67%; /* #E57373 */
+  }
+
+  /* Prevent overflow & pull-to-refresh on mobile iOS */
+  html,
+  body {
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
